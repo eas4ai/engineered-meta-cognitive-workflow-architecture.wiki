@@ -11,7 +11,8 @@ You should see this happening -
 I store the entire prompt (minus rules) in the "global rules" section. I put the rules in the "workspace rules" section.
 Most of the time, I do not need to "intialize" the global rules prompt. However, if I see the model isn't responding, I will say "You need to intialize your Memory Bank with the "Windsurf Memory System" and that usually does the trick. Once it has run through the "initialize memory bank" workflow, Tell it to "Exercute Evaluation Phase" or literally just pass the function "createTaskLog()".
 
-Exmaples:
+Examples:
+
 ![task-log](https://github.com/user-attachments/assets/30b31de7-fd75-4b32-bbea-cbd7a3260904)
 
 ![poc1](https://github.com/user-attachments/assets/20497fe2-b7fa-45c1-930e-042ad3eef463)
