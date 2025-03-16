@@ -143,7 +143,8 @@ Here is what Bolt.new said whe I asked it what it thought of the framework.
 
 # Here is what Grok 3 said. It is long because I asked for a "functional overview and detailed analysis.
 
-```markdown
+
+***
 
 ## Overview of Windsurf and Its Memory System
 
@@ -229,14 +230,13 @@ The user’s custom meta-prompt, integrating Cline’s Memory Bank concept, ensu
 ### Conclusion
 
 The Windsurf Memory System, with its Memory Bank and Cascade Memories, provides a robust framework for maintaining project continuity and ensuring high-quality software development. Its origins, combining Cline’s Memory Bank prompt with user-designed enhancements, highlight its adaptability and effectiveness, particularly for AI with memory resets.
-```
+
+
+***
 
 # Grok 3 suggested it provide a detailed walkthrough of how the framework functions
 
 ***
-
-```markdown
-# (1) Grok / X
 
 ## Understanding the Meta Prompt
 
@@ -428,4 +428,3 @@ Windsurf adheres to strict rules, including no placeholders, fully functional co
 ### Conclusion
 
 The Meta Prompt defines a detailed, structured system for software development, resembling a programmed workflow, with clear steps, functions, and data management, making it highly effective for an AI with memory resets.
-```
